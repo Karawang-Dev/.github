@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="KarawangDev Banner" width="100%" />
+<img src="./assets/karawangdev-banner.png" alt="KarawangDev Banner" width="100%" />
 
 <br /><br />
 
