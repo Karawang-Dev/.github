@@ -48,22 +48,22 @@
     <line x1="0" y1="125" x2="1200" y2="125" stroke="#34D399" stroke-opacity="0.18" stroke-dasharray="6 6" stroke-width="1" />
     <text x="1115" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#6EE7B7" fill-opacity="0.5">Java Sea</text>
 
-    <!-- Karawang Pin (West Java) -->
-    <g transform="translate(365, 236)">
+    <!-- Karawang Pin (West Java, just east of Jakarta/Bekasi, west of Subang) -->
+    <g transform="translate(322, 232)">
       <circle cx="0" cy="0" r="65" fill="url(#pinGlow)" />
       <circle cx="0" cy="0" r="22" fill="none" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5" />
       <circle cx="0" cy="0" r="8" fill="#10B981" stroke="#ECFDF5" stroke-width="2.5" />
     </g>
 
     <!-- Connector line to callout -->
-    <polyline points="365,236 410,175 440,175" fill="none" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.5" />
+    <polyline points="322,232 375,175 410,175" fill="none" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.5" />
 
     <!-- Glassmorphic Callout Box -->
-    <g transform="translate(440, 118)">
+    <g transform="translate(410, 118)">
       <rect width="265" height="92" rx="12" ry="12" fill="#041F17" fill-opacity="0.9" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5" />
       <text x="20" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Karawang</text>
       <text x="20" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#A7F3D0">West Java, Indonesia</text>
-      <text x="20" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#6EE7B7" fill-opacity="0.8">6.32° S, 107.30° E</text>
+      <text x="20" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#6EE7B7" fill-opacity="0.8">6.31° S, 107.29° E</text>
     </g>
   </g>
 </svg>

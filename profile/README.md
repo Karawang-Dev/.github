@@ -78,7 +78,7 @@ Read [CONTRIBUTING](https://github.com/karawang-dev) before your first pull requ
 ## Based in Karawang
 
 <div align="center">
-  <img src="./assets/map-karawang.jpg" alt="Based in Karawang Map" width="100%" />
+  <img src="./assets/map-karawang.svg" alt="Based in Karawang Map" width="100%" />
 </div>
 
 <br />
