@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+  <defs>
+    <linearGradient id="mapBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#03140F" />
+      <stop offset="100%" stop-color="#07261C" />
+    </linearGradient>
+    <radialGradient id="pinGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="mapClip">
+      <rect width="1200" height="380" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#mapClip)">
+    <rect width="1200" height="380" fill="url(#mapBg)" />
+
+    <!-- Subtle lat/lon grid -->
+    <g stroke="#10B981" stroke-opacity="0.08" stroke-width="1">
+      <line x1="0" y1="95" x2="1200" y2="95" />
+      <line x1="0" y1="190" x2="1200" y2="190" />
+      <line x1="0" y1="285" x2="1200" y2="285" />
+      <line x1="200" y1="0" x2="200" y2="380" />
+      <line x1="400" y1="0" x2="400" y2="380" />
+      <line x1="600" y1="0" x2="600" y2="380" />
+      <line x1="800" y1="0" x2="800" y2="380" />
+      <line x1="1000" y1="0" x2="1000" y2="380" />
+    </g>
+
+    <!-- Stylized Java / Indonesian Archipelago silhouettes -->
+    <g fill="#0C3B2C" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.5">
+      <!-- Sumatra tip -->
+      <path d="M120 40 L250 130 L275 185 L230 215 L155 155 L95 85 Z" />
+      <!-- Java Island -->
+      <path d="M275 230 L345 220 L435 228 L525 238 L615 245 L710 250 L785 262 L765 288 L675 282 L565 278 L455 275 L345 268 L270 252 Z" />
+      <!-- Bali & Nusa Tenggara -->
+      <path d="M805 266 L855 268 L850 284 L800 282 Z" />
+      <path d="M870 270 L945 272 L940 286 L868 284 Z" />
+      <!-- Kalimantan -->
+      <path d="M460 55 L580 42 L650 85 L635 165 L540 175 L465 140 Z" />
+      <!-- Sulawesi -->
+      <path d="M720 75 L790 65 L825 110 L780 155 L745 140 L730 105 Z" />
+    </g>
+
+    <!-- Equator / Reference line -->
+    <line x1="0" y1="125" x2="1200" y2="125" stroke="#34D399" stroke-opacity="0.18" stroke-dasharray="6 6" stroke-width="1" />
+    <text x="1115" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#6EE7B7" fill-opacity="0.5">Java Sea</text>
+
+    <!-- Karawang Pin (West Java) -->
+    <g transform="translate(365, 236)">
+      <circle cx="0" cy="0" r="65" fill="url(#pinGlow)" />
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="8" fill="#10B981" stroke="#ECFDF5" stroke-width="2.5" />
+    </g>
+
+    <!-- Connector line to callout -->
+    <polyline points="365,236 410,175 440,175" fill="none" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.5" />
+
+    <!-- Glassmorphic Callout Box -->
+    <g transform="translate(440, 118)">
+      <rect width="265" height="92" rx="12" ry="12" fill="#041F17" fill-opacity="0.9" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5" />
+      <text x="20" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Karawang</text>
+      <text x="20" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#A7F3D0">West Java, Indonesia</text>
+      <text x="20" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#6EE7B7" fill-opacity="0.8">6.32° S, 107.30° E</text>
+    </g>
+  </g>
+</svg>
